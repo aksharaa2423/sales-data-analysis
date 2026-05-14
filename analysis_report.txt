@@ -1,0 +1,13 @@
+#Sales data report 
+##objective
+analyze sales data using pandas
+
+##metrics calculated
+total revenue
+best selling product
+average sales
+
+##insights
+laptop generated highest revenue
+average sales value was good
+
